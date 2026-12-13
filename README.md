@@ -12,6 +12,6 @@ are not included in this GitHub repository.
 
 ## Under construction ... 
 
-Full release planned December 1, 2026
+Full release planned end of December, 2026
 
-MarioZ
+MarioZ, AUS
